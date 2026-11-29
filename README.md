@@ -1,10 +1,10 @@
 <!-- ============ ANIMATED HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=230&section=header&text=Muhammad&nbspAfzaal%20Khan&fontSize=62&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Cloud%20%E2%80%A2%20DevOps%20%E2%80%A2%20Web%20Development&descSize=20&descAlignY=58" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=230&section=header&text=Muhammad%20Afzaal%20Khan&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Cloud%20%E2%80%A2%20DevOps%20%E2%80%A2%20Web%20Development&descSize=20&descAlignY=58" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&random=false&width=700&height=50&lines=Hi+there%2C+I'm+Afzaal+Khan+%F0%9F%91%8B;Computer+Science+Student+%F0%9F%8E%93;Aspiring+DevOps+Engineer+%F0%9F%9A%80;AWS+%7C+Cloud+Computing+Enthusiast+%E2%98%81%EF%B8%8F;Linux+%2B+Docker+%2B+CI%2FCD+%F0%9F%90%A7;Building%2C+Learning+%26+Growing+%F0%9F%8C%B1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&random=false&width=700&height=50&lines=Hi+there%2C+I'm+Muhammad+Afzaal+Khan+%F0%9F%91%8B;Computer+Science+Student+%F0%9F%8E%93;Aspiring+DevOps+Engineer+%F0%9F%9A%80;AWS+%7C+Cloud+Computing+Enthusiast+%E2%98%81%EF%B8%8F;Linux+%2B+Docker+%2B+CI%2FCD+%F0%9F%90%A7;Building%2C+Learning+%26+Growing+%F0%9F%8C%B1" alt="Typing SVG" />
 </p>
 
 <p align="center">
