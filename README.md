@@ -27,7 +27,7 @@
 I'm a **Computer Science student at Bacha Khan University**, passionate about technology, cloud infrastructure, and software development.
 
 ```yaml
-name:      Afzaal Khan
+name:      Muhammad Afzaal Khan
 degree:    BS Computer Science (7th Semester)
 university: Bacha Khan University
 focus:     [AWS, Linux, Docker, CI/CD]
